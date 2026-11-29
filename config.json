@@ -1,0 +1,7 @@
+{
+  "severity_demo_thresholds_m": {"medium": 0.1, "high": 0.3, "critical": 0.6},
+  "authorities": {
+    "IT": {"name": "Italy", "authority": "CSIRT Italia / ACN", "reference": "D.Lgs. 138/2024, Art. 25", "information_url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive-italy"}
+  },
+  "simulate_failure": false
+}

@@ -1,0 +1,22 @@
+test_country (test_incidents.TestIncidents.test_country) ... ok
+test_deadline (test_incidents.TestIncidents.test_deadline) ... ok
+test_demo (test_incidents.TestIncidents.test_demo) ... ok
+test_discrepancy_not_attack (test_incidents.TestIncidents.test_discrepancy_not_attack) ... ok
+test_duplicate_and_persistence (test_incidents.TestIncidents.test_duplicate_and_persistence) ... ok
+test_failure_retry (test_incidents.TestIncidents.test_failure_retry) ... ok
+test_http (test_incidents.TestIncidents.test_http) ... 127.0.0.1 - - [29/Nov/2026 10:03:23] "GET /incident-reports HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 10:03:23] "POST /api/events HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 10:03:23] "GET /api/reports/LP-214F7FE7AA58/json HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 10:03:23] "GET /api/reports/LP-214F7FE7AA58/pdf HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 10:03:23] "GET /api/reports HTTP/1.1" 200 -
+ok
+test_lifecycle (test_incidents.TestIncidents.test_lifecycle) ... ok
+test_missing (test_incidents.TestIncidents.test_missing) ... ok
+test_normal (test_incidents.TestIncidents.test_normal) ... ok
+test_unaligned (test_incidents.TestIncidents.test_unaligned) ... ok
+test_validation (test_incidents.TestIncidents.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.011s
+
+OK

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "incident_id": "LP-E77FD446D088",
+  "version": 1,
+  "created_at": "2026-11-29T10:02:08+00:00",
+  "updated_at": "2026-11-29T10:02:08+00:00",
+  "event": {
+    "event_id": "DEMO-c9980be153464e189fb5e2f9235b0651",
+    "level": "ERROR",
+    "detected_at": "2026-11-29T10:02:08+00:00",
+    "occurred_at": "2026-11-29T09:52:08+00:00",
+    "country": "IT",
+    "category": "Satellite-Sensor Discrepancy",
+    "message": "Synthetic sensor series diverges from the independent reference.",
+    "infrastructure": "Synthetic water monitoring station",
+    "infrastructure_type": "Water level station",
+    "location": "Demo location, Italy",
+    "sensor_id": "DEMO-SENSOR",
+    "organisation": "Level Proof demonstration",
+    "contact": "Unknown",
+    "unit": "m",
+    "reference_source": "Synthetic GNSS-IR reference",
+    "vertical_reference": "Shared synthetic datum",
+    "sensor_source": "Synthetic sensor data",
+    "measurements": [
+      {
+        "time": "2026-11-29T09:37:08+00:00",
+        "sensor": 0.82,
+        "reference": 0.81
+      },
+      {
+        "time": "2026-11-29T09:42:08+00:00",
+        "sensor": 0.84,
+        "reference": 0.86
+      },
+      {
+        "time": "2026-11-29T09:47:08+00:00",
+        "sensor": 0.84,
+        "reference": 0.94
+      },
+      {
+        "time": "2026-11-29T09:52:08+00:00",
+        "sensor": 0.84,
+        "reference": 1.16
+      },
+      {
+        "time": "2026-11-29T09:57:08+00:00",
+        "sensor": 0.84,
+        "reference": 1.43
+      },
+      {
+        "time": "2026-11-29T10:02:08+00:00",
+        "sensor": 0.84,
+        "reference": 1.68
+      }
+    ],
+    "measurements_comparable": true,
+    "peak_deviation": 0.84,
+    "uncertainty": "Unknown",
+    "confirmed_impact": "No real impact; synthetic scenario.",
+    "potential_impact": "Illustrative loss of measurement integrity and reliability.",
+    "suspected_cause": "Not established; discrepancy alone is not evidence of attack.",
+    "cyber_relevance": true,
+    "significant_impact": true,
+    "cross_border_impact": "Unknown",
+    "indicators_of_compromise": "Unknown",
+    "synthetic": true
+  },
+  "severity": "CRITICAL",
+  "incident_status": "OPEN",
+  "report_status": "GENERATED",
+  "nis2_assessment": "Potentially reportable under NIS2",
+  "assessment_rationale": "Upstream flags indicate both potential cybersecurity relevance and significant impact; human verification required.",
+  "authority": {
+    "name": "Italy",
+    "authority": "CSIRT Italia / ACN",
+    "reference": "D.Lgs. 138/2024, Art. 25",
+    "information_url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive-italy"
+  },
+  "awareness_at": "2026-11-29T10:02:08+00:00",
+  "deadlines": {
+    "early_warning": "2026-11-30T10:02:08+00:00",
+    "incident_notification": "2026-12-02T10:02:08+00:00",
+    "final_report_demo": null
+  },
+  "submission_status": "SIMULATED_SENT",
+  "submissions": [
+    {
+      "stage": "Early Warning",
+      "timestamp": "2026-11-29T10:02:08+00:00",
+      "status": "SIMULATED_SENT",
+      "receipt_id": "DEMO-9E6760D032AC4050",
+      "destination": "CSIRT Italia / ACN",
+      "notice": "SIMULATED SUBMISSION — NO REAL AUTHORITY HAS BEEN CONTACTED"
+    }
+  ],
+  "timeline": [
+    {
+      "time": "2026-11-29T10:02:08+00:00",
+      "description": "Source event detected"
+    },
+    {
+      "time": "2026-11-29T10:02:08+00:00",
+      "description": "Internal incident report generated"
+    },
+    {
+      "time": "2026-11-29T10:02:08+00:00",
+      "description": "Early Warning: SIMULATED_SENT"
+    }
+  ],
+  "recommended_actions": [
+    "Preserve relevant logs and measurement provenance.",
+    "Ask qualified personnel to verify sensor and reference data independently.",
+    "Assess service impact and cybersecurity relevance with the responsible organisation."
+  ],
+  "notice": "SIMULATED SUBMISSION — NO REAL AUTHORITY HAS BEEN CONTACTED",
+  "demo_only": true
+}

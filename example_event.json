@@ -1,0 +1,58 @@
+{
+  "event_id": "DEMO-7e8684f6ebc34995a66aa8095286192a",
+  "level": "ERROR",
+  "category": "Satellite-Sensor Discrepancy",
+  "message": "Synthetic sensor series diverges from the independent reference.",
+  "detected_at": "2026-11-29T10:03:21+00:00",
+  "occurred_at": "2026-11-29T09:53:21+00:00",
+  "awareness_at": "2026-11-29T10:03:21+00:00",
+  "country": "IT",
+  "infrastructure": "Synthetic water monitoring station",
+  "infrastructure_type": "Water level station",
+  "location": "Demo location, Italy",
+  "sensor_id": "DEMO-SENSOR",
+  "organisation": "Level Proof demonstration",
+  "unit": "m",
+  "sensor_source": "Synthetic sensor data",
+  "reference_source": "Synthetic GNSS-IR reference",
+  "vertical_reference": "Shared synthetic datum",
+  "measurements_comparable": true,
+  "synthetic": true,
+  "cyber_relevance": true,
+  "significant_impact": true,
+  "confirmed_impact": "No real impact; synthetic scenario.",
+  "potential_impact": "Illustrative loss of measurement integrity and reliability.",
+  "suspected_cause": "Not established; discrepancy alone is not evidence of attack.",
+  "measurements": [
+    {
+      "time": "2026-11-29T09:38:21+00:00",
+      "sensor": 0.82,
+      "reference": 0.81
+    },
+    {
+      "time": "2026-11-29T09:43:21+00:00",
+      "sensor": 0.84,
+      "reference": 0.86
+    },
+    {
+      "time": "2026-11-29T09:48:21+00:00",
+      "sensor": 0.84,
+      "reference": 0.94
+    },
+    {
+      "time": "2026-11-29T09:53:21+00:00",
+      "sensor": 0.84,
+      "reference": 1.16
+    },
+    {
+      "time": "2026-11-29T09:58:21+00:00",
+      "sensor": 0.84,
+      "reference": 1.43
+    },
+    {
+      "time": "2026-11-29T10:03:21+00:00",
+      "sensor": 0.84,
+      "reference": 1.68
+    }
+  ]
+}
